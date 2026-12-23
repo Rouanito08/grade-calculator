@@ -17,7 +17,8 @@ def letter_grade(mark):
         return "C"
     if mark >= 50:
         return "D"
-    return "F"
+    if mark < 50:
+        return "F"
 
 
 if __name__ == "__main__":
